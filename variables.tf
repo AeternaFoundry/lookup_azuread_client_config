@@ -11,5 +11,6 @@ EOT
       read = optional(string)
     }))
   }))
+  default = { all = {} }
 }
 
